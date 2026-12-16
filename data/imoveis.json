@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T06:57:12.868Z",
+  "atualizadoEm": "2026-12-16T04:30:39.317Z",
   "cidade": "Itumbiara",
   "fontes": [
     "Inovare",
@@ -8,13 +8,13 @@
     "VLS",
     "WE Corretora"
   ],
-  "total": 1442,
+  "total": 1443,
   "comPreco": 1341,
   "porFonte": {
     "Inovare": 691,
-    "Beira Rio": 437,
+    "Beira Rio": 438,
     "Viga": 89,
-    "VLS": 303,
+    "VLS": 251,
     "WE Corretora": 24
   },
   "imoveis": [
@@ -2614,8 +2614,7 @@
       "titulo": "Terreno - Jardim Liberdade",
       "link": "https://www.souinovareimoveis.com.br/imovel/terreno-itumbiara-319-m/TE0229-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -2904,8 +2903,7 @@
       "titulo": "Terreno - Alto do Trindade",
       "link": "https://www.souinovareimoveis.com.br/imovel/terreno-itumbiara-320-m/TE0194-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -2941,8 +2939,7 @@
       "titulo": "Terreno - Residencial Madri",
       "link": "https://www.souinovareimoveis.com.br/imovel/terreno-itumbiara-400-m/TE0151-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -5248,8 +5245,7 @@
       "titulo": "Casa - Setor Novo Horizonte",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-1-m/CA1693-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -5285,8 +5281,7 @@
       "titulo": "Casa - Setor Nossa Senhora da Saúde",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos/CA1443-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -6296,8 +6291,7 @@
       "titulo": "Casa - Setor Afonso Pena",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-1-m/CA1638-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -6406,8 +6400,7 @@
       "titulo": "Terreno - Residencial beira Rio I",
       "link": "https://www.souinovareimoveis.com.br/imovel/terreno-itumbiara-486-m/TE0274-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -6956,6 +6949,24 @@
       "preco": 260000,
       "quartos": 2,
       "banheiros": null,
+      "vagas": 2,
+      "area": 0,
+      "suites": 1,
+      "bairro": "Buritis III",
+      "cidade": "Itumbiara",
+      "endereco": null,
+      "titulo": "Casa | Buritis III - Itumbiara",
+      "link": "https://www.beirarioimoveis.com.br/imovel/casa-a-venda-2-quartos-1-suite-2-vagas-buritis-iii-itumbiara-go/2910",
+      "fontes": [
+        "Beira Rio"
+      ]
+    },
+    {
+      "fonte": "Beira Rio",
+      "tipo": "Casa",
+      "preco": 260000,
+      "quartos": 2,
+      "banheiros": null,
       "vagas": 1,
       "area": 0,
       "suites": null,
@@ -6982,24 +6993,6 @@
       "endereco": null,
       "titulo": "Casa | Jardim Leonora - Itumbiara",
       "link": "https://www.beirarioimoveis.com.br/imovel/casa-a-venda-2-quartos-2-vagas-jardim-leonora-itumbiara-go/2348",
-      "fontes": [
-        "Beira Rio"
-      ]
-    },
-    {
-      "fonte": "Beira Rio",
-      "tipo": "Casa",
-      "preco": 260000,
-      "quartos": 2,
-      "banheiros": null,
-      "vagas": 2,
-      "area": 0,
-      "suites": null,
-      "bairro": "Buritis III",
-      "cidade": "Itumbiara",
-      "endereco": null,
-      "titulo": "Casa | Buritis III - Itumbiara",
-      "link": "https://www.beirarioimoveis.com.br/imovel/casa-a-venda-2-quartos-2-vagas-buritis-iii-itumbiara-go/2229",
       "fontes": [
         "Beira Rio"
       ]
@@ -7595,8 +7588,7 @@
       "titulo": "Casa - Jardim Liberdade",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos/CA0009-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -7939,8 +7931,7 @@
       "titulo": "Casa - Setor Santa Rita",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-92-m/CA1552-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -8355,8 +8346,7 @@
       "titulo": "Casa - Jardim Flamboyant",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-130-m/CA1629-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -9436,8 +9426,7 @@
       "titulo": "Casa - Jardim Beira Rio",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-1-m/CA1617-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -9473,8 +9462,7 @@
       "titulo": "Casa - Setor Novo Horizonte",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos/CA1192-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -9619,8 +9607,7 @@
       "titulo": "Casa - Setor Planalto",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-95-m/CA1277-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -9873,7 +9860,6 @@
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-91-m/CA1615-BOLK",
       "fontes": [
         "Inovare",
-        "VLS",
         "Beira Rio"
       ]
     },
@@ -10018,8 +10004,7 @@
       "titulo": "Casa - Cidade Jardim",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-95-m/CA1658-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -10127,8 +10112,7 @@
       "titulo": "Casa - Karfan",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-170-m/CA0109-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -10200,8 +10184,7 @@
       "titulo": "Casa - Setor Buritys",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-90-m/CA1317-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -12059,8 +12042,7 @@
       "titulo": "Casa - Setor Paranaíba",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-250-m/CA0771-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -12186,8 +12168,7 @@
       "titulo": "Casa - Alto da Boa Vista",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-1-m/CA1531-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -12548,8 +12529,7 @@
       "titulo": "Casa - Setor Nova Aurora",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-120-m/CA1404-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -12568,7 +12548,6 @@
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-110-m/CA1627-BOLK",
       "fontes": [
         "Inovare",
-        "VLS",
         "Beira Rio"
       ]
     },
@@ -12605,8 +12584,7 @@
       "titulo": "Casa - Alto do Trindade",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-200-m/CA0733-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -13220,8 +13198,7 @@
       "titulo": "Casa - Setor Paranaíba",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-105-m/CA1157-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -13294,8 +13271,7 @@
       "titulo": "Casa - Jardim América",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-100-m/CA1418-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -13818,8 +13794,7 @@
       "titulo": "Casa - Setor Social",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-170-m/CA1474-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -13946,8 +13921,7 @@
       "titulo": "Casa - Setor Paranaíba",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-160-m/CA1710-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -14289,8 +14263,7 @@
       "titulo": "Casa - Alto do Trindade",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-126-m/CA1570-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -14308,8 +14281,7 @@
       "titulo": "Casa - Setor Planalto",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-140-m/CA0519-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -14345,8 +14317,7 @@
       "titulo": "Casa - Setor Afonso Pena",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos-167-m/CA1246-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -15050,7 +15021,6 @@
       "link": "https://www.souinovareimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-90-m/AP0242-BOLK",
       "fontes": [
         "Inovare",
-        "VLS",
         "Beira Rio"
       ]
     },
@@ -15124,8 +15094,7 @@
       "titulo": "Casa - Setor Central",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos/CA1429-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -15199,7 +15168,6 @@
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos-190-m/CA1048-BOLK",
       "fontes": [
         "Inovare",
-        "VLS",
         "Beira Rio"
       ]
     },
@@ -15705,8 +15673,7 @@
       "titulo": "Apartamento - Alto da Boa Vista",
       "link": "https://www.souinovareimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-150-m/AP0241-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -16229,8 +16196,7 @@
       "titulo": "Casa - Centro",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos-274-m/CA1254-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -16339,8 +16305,7 @@
       "titulo": "Casa - Setor Central",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-250-m/CA1188-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -17533,8 +17498,7 @@
       "titulo": "Casa - Residencial beira Rio II",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-135-m/CA1466-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -18797,8 +18761,7 @@
       "titulo": "Apartamento - Alto da Boa Vista",
       "link": "https://www.souinovareimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-12-m/AP0004-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -18888,8 +18851,7 @@
       "titulo": "Casa - Alto da Boa Vista",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-200-m/CA1665-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -19285,8 +19247,7 @@
       "titulo": "Casa - Residencial beira Rio II",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-203-m/CA1436-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -19611,8 +19572,7 @@
       "titulo": "Casa - Alto da Boa Vista",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-280-m/CA1232-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -19792,8 +19752,7 @@
       "titulo": "Casa - Jardim Morumbi",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-183-m/CA1685-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -19938,8 +19897,7 @@
       "titulo": "Chácara - Zona Rural",
       "link": "https://www.souinovareimoveis.com.br/imovel/chacara-itumbiara-2-quartos-1-m/CH0006-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -20497,8 +20455,7 @@
       "titulo": "Casa - Residencial beira Rio I",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-210-m/CA0869-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -21814,8 +21771,7 @@
       "titulo": "Casa - Setor Santos Dumont",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-569-m/CA1158-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -21923,8 +21879,7 @@
       "titulo": "Casa - Residencial beira Rio I",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-200-m/CA0971-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -22032,8 +21987,7 @@
       "titulo": "Rancho - Zona Rural",
       "link": "https://www.souinovareimoveis.com.br/imovel/rancho-itumbiara-3-quartos/RA0031-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -22069,8 +22023,7 @@
       "titulo": "Casa - Residencial beira Rio I",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos-300-m/CA1168-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -22214,8 +22167,7 @@
       "titulo": "Casa - Setor Central",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-8-quartos-280-m/CA1011-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -22899,8 +22851,7 @@
       "titulo": "Casa - Residencial beira Rio II",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-302-m/CA1464-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -23064,7 +23015,6 @@
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos-400-m/CA0903-BOLK",
       "fontes": [
         "Inovare",
-        "VLS",
         "Beira Rio"
       ]
     },
@@ -23137,8 +23087,7 @@
       "titulo": "Casa - Setor Central",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos-400-m/CA0601-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -24002,8 +23951,7 @@
       "titulo": "Casa - Condominio Horizontal Paraíso",
       "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-262-m/CA0994-BOLK",
       "fontes": [
-        "Inovare",
-        "VLS"
+        "Inovare"
       ]
     },
     {
@@ -24271,7 +24219,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Setor Buritys",
-      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-79-m/CA0231-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-79-m/CA0231-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24286,7 +24237,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Fazenda - Zona Rural",
-      "link": "https://www.souinovareimoveis.com.br/imovel/fazenda-itumbiara-5-808-m/FA0010-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/fazenda-itumbiara-5-808-m/FA0010-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24301,7 +24255,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Área - Setor Comercial",
-      "link": "https://www.souinovareimoveis.com.br/imovel/area-itumbiara-36-303-m/AR0027-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/area-itumbiara-36-303-m/AR0027-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24316,7 +24273,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Maria Luiza Machado",
-      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-106-m/CA1207-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-2-quartos-106-m/CA1207-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24331,7 +24291,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Apartamento - Setor Nova Aurora",
-      "link": "https://www.souinovareimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-149-m/AP0159-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-149-m/AP0159-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24346,7 +24309,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Setor Central",
-      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-180-m/CA0596-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-180-m/CA0596-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24361,7 +24327,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Galpão - Setor Nova Aurora",
-      "link": "https://www.souinovareimoveis.com.br/imovel/galpao-itumbiara-800-m/GA0006-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/galpao-itumbiara-800-m/GA0006-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24376,7 +24345,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Chácara - Distrito Agro Industrial",
-      "link": "https://www.souinovareimoveis.com.br/imovel/chacara-itumbiara-6-alqueires-goiano/CH0019-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/chacara-itumbiara-6-alqueires-goiano/CH0019-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24391,7 +24363,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Jardim Liberdade",
-      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-100-m/CA1484-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-100-m/CA1484-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24406,7 +24381,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Área - Distrito Agro Industrial",
-      "link": "https://www.souinovareimoveis.com.br/imovel/area-itumbiara-1-500-alqueires-goiano/AR0055-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/area-itumbiara-1-500-alqueires-goiano/AR0055-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24421,7 +24399,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Galpão - Setor Santa Rita",
-      "link": "https://www.souinovareimoveis.com.br/imovel/galpao-itumbiara-1-400-m/GA0147-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/galpao-itumbiara-1-400-m/GA0147-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24436,7 +24417,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Residencial Jardim Primavera",
-      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos-400-m/CA0930-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-4-quartos-400-m/CA0930-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24451,7 +24435,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Galpão - Setor Santa Rita",
-      "link": "https://www.souinovareimoveis.com.br/imovel/galpao-itumbiara-390-m/GA0138-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/galpao-itumbiara-390-m/GA0138-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "Inovare",
@@ -24466,7 +24453,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Setor Central",
-      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-160-m/CA1692-BOLK"
+      "link": "https://www.souinovareimoveis.com.br/imovel/casa-itumbiara-3-quartos-160-m/CA1692-BOLK",
+      "fontes": [
+        "Inovare"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24481,7 +24471,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Apartamento - Alto da Boa Vista",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-176-m/AP0029-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-176-m/AP0029-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24496,7 +24489,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Terreno - Setor Santa Rita",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/terreno-itumbiara-1-440-m/TE0146-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/terreno-itumbiara-1-440-m/TE0146-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24511,7 +24507,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Chácara - Zona Rural",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/chacara-itumbiara-2-quartos-629-000-m/CH0002-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/chacara-itumbiara-2-quartos-629-000-m/CH0002-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24526,7 +24525,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Rancho - Zona Rural",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/rancho-itumbiara-360-m/RA0005-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/rancho-itumbiara-360-m/RA0005-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24541,7 +24543,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Sobrado - Jardim Morumbi",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/sobrado-itumbiara-5-quartos-509-m/SO0016-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/sobrado-itumbiara-5-quartos-509-m/SO0016-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24556,7 +24561,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Jardim Morumbi",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/casa-itumbiara-3-quartos-111-m/CA0460-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/casa-itumbiara-3-quartos-111-m/CA0460-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24571,7 +24579,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Vila de Furnas",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/casa-itumbiara-4-quartos/CA0481-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/casa-itumbiara-4-quartos/CA0481-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24586,7 +24597,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Apartamento - Alto da Boa Vista",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-94-m/AP0051-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-94-m/AP0051-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24601,7 +24615,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Sala - Setor Afonso Pena",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/sala-itumbiara-40-m/SA0001-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/sala-itumbiara-40-m/SA0001-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24616,7 +24633,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Área - Setor Santa Rita",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/area-itumbiara-7-100-m/AR0009-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/area-itumbiara-7-100-m/AR0009-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24631,7 +24651,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Apartamento - Setor Central",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-150-m/AP0023-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/apartamento-itumbiara-3-quartos-150-m/AP0023-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24646,7 +24669,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Prédio - Setor Afonso Pena",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/predio-itumbiara-290-m/PR0001-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/predio-itumbiara-290-m/PR0001-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24661,7 +24687,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Alto do Trindade",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/casa-itumbiara-5-quartos-420-m/CA0305-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/casa-itumbiara-5-quartos-420-m/CA0305-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24676,7 +24705,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Sobrado - Setor Central",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/sobrado-itumbiara-6-quartos/SO0022-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/sobrado-itumbiara-6-quartos/SO0022-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "VLS",
@@ -24691,7 +24723,10 @@
       "cidade": "Itumbiara",
       "endereco": null,
       "titulo": "Casa - Residencial Jardim Primavera",
-      "link": "https://www.vlsseguroseimoveis.com.br/imovel/casa-itumbiara-4-quartos-365-m/CA0885-VLSD"
+      "link": "https://www.vlsseguroseimoveis.com.br/imovel/casa-itumbiara-4-quartos-365-m/CA0885-VLSD",
+      "fontes": [
+        "VLS"
+      ]
     },
     {
       "fonte": "Beira Rio",
@@ -25397,6 +25432,21 @@
       "endereco": null,
       "titulo": "Casa | Alto do Trindade - Itumbiara",
       "link": "https://www.beirarioimoveis.com.br/imovel/casa-a-venda-3-quartos-1-suite-4-vagas-alto-do-trindade-itumbiara-go/1453"
+    },
+    {
+      "fonte": "Beira Rio",
+      "tipo": "Casa",
+      "preco": null,
+      "quartos": 3,
+      "banheiros": null,
+      "vagas": 2,
+      "area": 170,
+      "suites": 1,
+      "bairro": "Residencial Beira Rio 2",
+      "cidade": "Itumbiara",
+      "endereco": null,
+      "titulo": "Casa | Residencial Beira Rio 2 - Itumbiara",
+      "link": "https://www.beirarioimoveis.com.br/imovel/casa-a-venda-3-quartos-1-suite-2-vagas-residencial-beira-rio-2-itumbiara-go/2911"
     },
     {
       "fonte": "Beira Rio",
